@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title> Nimbus | Maquillaje de Lujo</title>
+  <img src="" alt="logo">
+
+  <!-- Fuentes elegantes -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <style>
+    /* 🌸 Estilos generales */
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background-color: #fffafc;
+      color: #3d3d3d;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 60px;
+      background-color: #fff;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    }
+
+    header h1 {
+      font-family: 'Playfair Display', serif;
+      color: #c89b7b;
+      font-size: 28px;
+      letter-spacing: 1px;
+    }
+
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #3d3d3d;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #c89b7b;
+    }
+
+    /* 🌷 Hero */
+    .hero {
+      background: linear-gradient(to right, #ffe9f3, #fff);
+      text-align: center;
+      padding: 100px 20px;
+    }
+
+    .hero h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 42px;
+      color: #c89b7b;
+    }
+
+    .hero p {
+      font-size: 18px;
+      margin: 10px 0 30px;
+    }
+
+    .hero button {
+      background-color: #c89b7b;
+      color: white;
+      border: none;
+      padding: 12px 30px;
+      font-size: 16px;
+      border-radius: 30px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .hero button:hover {
+      background-color: #b18369;
+    }
+
+    /* 💋 Productos */
+    .productos {
+      padding: 60px 10%;
+      text-align: center;
+    }
+
+    .productos h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 30px;
+      color: #c89b7b;
+      margin-bottom: 40px;
+    }
+
+    .grid-productos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+
+    .producto {
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      overflow: hidden;
+      transition: transform 0.3s;
+    }
+
+    .producto:hover {
+      transform: translateY(-5px);
+    }
+
+    .producto img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+    }
+
+    .producto h4 {
+      margin: 15px 0 5px;
+      color: #c89b7b;
+    }
+
+    .producto p {
+      font-size: 14px;
+      color: #555;
+      padding: 0 10px 20px;
+    }
+
+    /* 💫 Sobre nosotros */
+    .sobre {
+      background-color: #fff1f6;
+      padding: 60px 15%;
+      text-align: center;
+    }
+
+    .sobre h3 {
+      font-family: 'Playfair Display', serif;
+      color: #c89b7b;
+      font-size: 28px;
+    }
+
+    .sobre p {
+      max-width: 700px;
+      margin: 20px auto;
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    /* ✨ Testimonios */
+    .testimonios {
+      padding: 60px 10%;
+      text-align: center;
+    }
+
+    .testimonios h3 {
+      font-family: 'Playfair Display', serif;
+      color: #c89b7b;
+      margin-bottom: 40px;
+    }
+
+    .comentarios {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+    }
+
+    .comentario {
+      background: #fff;
+      border-radius: 8px;
+      padding: 20px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      max-width: 300px;
+    }
+
+    .comentario p {
+      font-style: italic;
+      font-size: 14px;
+      margin-bottom: 10px;
+    }
+
+    .comentario span {
+      font-weight: 500;
+      color: #c89b7b;
+    }
+
+    /* 💌 Suscripción */
+    .suscripcion {
+      background-color: #fff1f6;
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    .suscripcion input {
+      padding: 10px 20px;
+      border-radius: 30px;
+      border: 1px solid #ccc;
+      margin-right: 10px;
+      width: 250px;
+    }
+
+    .suscripcion button {
+      background-color: #c89b7b;
+      color: white;
+      border: none;
+      padding: 10px 25px;
+      border-radius: 30px;
+      cursor: pointer;
+    }
+
+    /* 🌺 Footer */
+    footer {
+      background-color: #fff;
+      text-align: center;
+      padding: 30px 10px;
+      border-top: 1px solid #eee;
+      color: #777;
+      font-size: 14px;
+    }
+
+    footer a {
+      color: #c89b7b;
+      text-decoration: none;
+      margin: 0 10px;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- 🌸 HEADER -->
+  <header>
+    <h1> Nimbus</h1>
+    <nav>
+      <a href="#">Inicio</a>
+      <a href="#">Productos</a>
+      <a href="#">Ofertas</a>
+      <a href="#">Blog</a>
+      <a href="#">Contacto</a>
+    </nav>
+  </header>
+
+  <!-- 🌷 HERO -->
+  <section class="hero">
+    <h2>EL CIELO ES TU LIENCIO, JUNTAS SIN LIMITES </h2>
+    <p>Maquillaje de lujo inspirado en la elegancia moderna.</p>
+    <button>🛍️ Explorar colección</button>
+  </section>
+
+  <!-- 💋 PRODUCTOS -->
+  <section class="productos">
+    <h3>Productos Destacados</h3>
+    <div class="grid-productos">
+      <div class="producto">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjfJkfWb7DADLpAZgvX7urOhuxA5Fo-M2snA&s" alt="Labial Satin Luxe">
+        <h4>Labial Satin Luxe</h4>
+        <p>Color intenso, textura sedosa.</p>
+      </div>
+      <div class="producto">
+        <img src="https://aaronblanco.com/wp-content/uploads/2024/09/HD_SKIN_HYDRAGLOW_FOUNDATION_30ML_1N14_Face_0_SO.png" alt="Base Luminosa HydraGlow">
+        <h4>Base Luminosa HydraGlow</h4>
+        <p>Hidratación y cobertura perfecta.</p>
+      </div>
+      <div class="producto">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjJgCsx2MHevFwJlKtI6VPm6wKz2TEWMGFoQ&s" alt="Paleta Rosé Dreams">
+        <h4>Paleta Rosé Dreams</h4>
+        <p>Sombras inspiradas en la feminidad.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 💫 SOBRE NOSOTROS -->
+  <section class="sobre">
+    <h3>Sobre Smart de Nimbus</h3>
+    <p>En <strong>Smart de Nimbus</strong>, creemos que la elegancia comienza con la confianza.  
+      Nuestros productos combinan fórmulas innovadoras con una estética sofisticada para realzar tu belleza natural.</p>
+  </section>
+
+  <!-- 💬 TESTIMONIOS -->
+  <section class="testimonios">
+    <h3>Opiniones de nuestras clientas</h3>
+    <div class="comentarios">
+      <div class="comentario">
+        <p>"El mejor labial que he probado, dura horas y se siente increíble."</p>
+        <span>— María G.</span>
+      </div>
+      <div class="comentario">
+        <p>"Los empaques son preciosos, y la calidad es excelente."</p>
+        <span>— Laura P.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 💌 SUSCRIPCIÓN -->
+  <section class="suscripcion">
+    <h3>Únete a nuestro círculo dorado</h3>
+    <p>Recibe promociones exclusivas y consejos de belleza.</p>
+    <form>
+      <input type="email" placeholder="Tu correo electrónico" required />
+      <button type="submit">Suscribirme</button>
+    </form>
+  </section>
+
+  <!-- 🌺 FOOTER -->
+  <footer>
+    <div>
+      <a href="#">Política de privacidad</a> |
+      <a href="#">Envíos</a> |
+      <a href="#">Devoluciones</a> |
+      <a href="#">Contacto</a>
+    </div>
+    <p>© 2025 Smart de Nimbus. Todos los derechos reservados.</p>
+  </footer>
+
+</body>
+</html>
