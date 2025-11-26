@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nimbus Beauty</title>
+    <link rel="stylesheet" href="./estilos.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:wght@400;700&display=swap');
+
+      
+        
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo" onclick="showPage('home')">NIMBUS</div>
+            <ul class="nav-links">
+                <li><a onclick="showPage('tienda')">Tienda</a></li>
+                <li><a onclick="showPage('looks')">Looks</a></li>
+                <li><a onclick="showPage('tutoriales')">Tutoriales</a></li>
+                <li><a onclick="showPage('contacto')">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HOME -->
+    <div id="home" class="page active">
+        <section class="hero">
+            <div class="hero-content">
+                <h1>NIMBUS BEAUTY</h1>
+                <p>Maquillaje de alta gama para mujeres sofisticadas</p>
+                <button class="cta-button" onclick="showPage('tienda')">Explorar Colección</button>
+            </div>
+        </section>
+    </div>
+
+    <!-- TIENDA -->
+    <div id="tienda" class="page">
+        <section>
+            <div class="section-header">
+                <h2>NUESTRA TIENDA</h2>
+                <p>Productos premium seleccionados para ti</p>
+             
+
+            </div>
+
+            <div class="products-container">
+                <div class="product-item">
+                    <div class="product-img">
+                        <img src="./img/principal.png" alt="">
+                    </div>
+                    <div class="product-details">
+                        <div class="product-category">ROSTRO</div>
+                        <div class="product-name">Base Nimbus Full</div>
+                        <div class="product-desc">Acabado radiante de larga duración con cobertura media a completa.</div>
+                    
+                        <div class="product-price">$80.000</div>
+                        <button class="btn-primary">Agregar al Carrito</button>
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <div class="product-img">
+                        <img src="./img/paleta.webp" alt="">
+                    </div>
+                    <div class="product-details">
+                        <div class="product-category">OJOS</div>
+                        <div class="product-name">Paleta Nude Signature</div>
+                        <div class="product-desc">8 tonos nude sofisticados con acabados mate y brillante.</div>
+                        <div class="product-price">$60.000</div>
+                        <button class="btn-primary">Agregar al Carrito</button>
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <div class="product-img">
+                        <img src="./img/labial.webp" alt="">
+                    </div>
+                    <div class="product-details">
+                        <div class="product-category">LABIOS</div>
+                        <div class="product-name">Labial Terciopelo Mate</div>
+                        <div class="product-desc">Textura aterciopelada premium con pigmentación intensa.</div>
+                        <div class="product-price">$40.000</div>
+                        <button class="btn-primary">Agregar al Carrito</button>
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <div class="product-img">
+                 <img src="./img/iluminadores.webp" alt="">
+                    </div>
+                    <div class="product-details">
+                        <div class="product-category">ROSTRO</div>
+                        <div class="product-name">Iluminador Celestial</div>
+                        <div class="product-desc">Brillo natural y sofisticado que realza tus mejores rasgos.</div>
+                        <div class="product-price">$60.000</div>
+                        <button class="btn-primary">Agregar al Carrito</button>
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <div class="product-img">
+                    <img src="img/mascara.jpg" alt="">
+                    </div>
+                    <div class="product-details">
+                        <div class="product-category">OJOS</div>
+                        <div class="product-name">Máscara Volumen Extremo</div>
+                        <div class="product-desc">Pestañas dramáticas con volumen y longitud excepcional.</div>
+                        <div class="product-price">$90.000</div>
+                        <button class="btn-primary">Agregar al Carrito</button>
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <div class="product-img">
+                      <img src="img/rubor.webp" alt="">
+                    </div>
+                    <div class="product-details">
+                        <div class="product-category">ROSTRO</div>
+                        <div class="product-name">Rubor Nimbus</div>
+                        <div class="product-desc">Color natural que dura todo el día con textura suave.</div>
+                        <div class="product-price">$50.000</div>
+                        <button class="btn-primary">Agregar al Carrito</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- LOOKS -->
+    <div id="looks" class="page">
+        <section>
+            <div class="section-header">
+                <h2>GALERÍA DE LOOKS</h2>
+                <p>Inspiración para cada ocasión</p>
+            </div>
+
+            <div class="looks-container">
+                <div class="look-item">
+                    <div class="look-img">
+                     <img src="img/look de dia.jpg" alt="">
+                    </div>
+                    <div class="look-info">
+                        <h3 class="look-title">Natural Elegante</h3>
+                        <p class="look-desc">Sofisticación minimalista perfecta para el día a día.</p>
+                    </div>
+                </div>
+
+                <div class="look-item">
+                    <div class="look-img">
+                     <img src="img/look noche.jpg" alt="">
+                    </div>
+                    <div class="look-info">
+                        <h3 class="look-title">Smokey Clásico</h3>
+                        <p class="look-desc">Intensidad y glamour nocturno perfecto para eventos.</p>
+                    </div>
+                </div>
+
+                <div class="look-item">
+                    <div class="look-img">
+              <img src="img/novias.jpg" alt="">
+                    </div>
+                    <div class="look-info">
+                        <h3 class="look-title">Bridal Luxury</h3>
+                        <p class="look-desc">Perfección romántica para novias. Delicadeza atemporal.</p>
+                    </div>
+                </div>
+
+                <div class="look-item">
+                    <div class="look-img">
+                       <img src="img/maquillaje de alta gama.jpg" alt="">
+                    </div>
+                    <div class="look-info">
+                        <h3 class="look-title">Editorial Vogue</h3>
+                        <p class="look-desc">Alta moda y creatividad para destacar con estilo.</p>
+                    </div>
+                </div>
+
+                <div class="look-item">
+                    <div class="look-img">
+                      <img src="img/maquillaje sostificado.avif" alt="">
+                    </div>
+                    <div class="look-info">
+                        <h3 class="look-title">Red Carpet Glam</h3>
+                        <p class="look-desc">Lujo y sofisticación absoluta para tus mejores momentos.</p>
+                    </div>
+                </div>
+
+                <div class="look-item">
+                    <div class="look-img">
+                        <img src="img/maquillaje glow.webp" alt="">
+                    </div>
+                    <div class="look-info">
+                        <h3 class="look-title">Sunset Glow</h3>
+                        <p class="look-desc">Calidez y luminosidad natural con tonos cálidos.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- TUTORIALES -->
+    <div id="tutoriales" class="page">
+        <section>
+            <div class="section-header">
+                <h2>TUTORIALES EXCLUSIVOS</h2>
+                <p>Aprende las técnicas de profesionales</p>
+            </div>
+
+            <div class="tutorials-container">
+                <div class="tutorial-item">
+                    <div class="tutorial-thumb">
+                        <div class="img-placeholder">Miniatura del video<br>Recomendado: 1280x720px</div>
+                        <div class="play-overlay">
+                            <div class="play-btn">▶</div>
+                        </div>
+                    </div>
+                    <div class="tutorial-content">
+                        <div class="tutorial-duration">Duración: 12:30</div>
+                        <h3 class="tutorial-title">Base Perfecta: Técnica Profesional</h3>
+                        <p class="tutorial-desc">Aprende a aplicar la base como un experto para un acabado impecable.</p>
+                        <button class="btn-secondary">Ver Tutorial</button>
+                    </div>
+                </div>
+
+                <div class="tutorial-item">
+                    <div class="tutorial-thumb">
+                        <div class="img-placeholder">Miniatura del video<br>Recomendado: 1280x720px</div>
+                        <div class="play-overlay">
+                            <div class="play-btn">▶</div>
+                        </div>
+                    </div>
+                    <div class="tutorial-content">
+                        <div class="tutorial-duration">Duración: 15:45</div>
+                        <h3 class="tutorial-title">Smokey Eyes Paso a Paso</h3>
+                        <p class="tutorial-desc">Domina la técnica del smokey eye clásico con tips profesionales.</p>
+                        <button class="btn-secondary">Ver Tutorial</button>
+                    </div>
+                </div>
+
+                <div class="tutorial-item">
+                    <div class="tutorial-thumb">
+                        <div class="img-placeholder">Miniatura del video<br>Recomendado: 1280x720px</div>
+                        <div class="play-overlay">
+                            <div class="play-btn">▶</div>
+                        </div>
+                    </div>
+                    <div class="tutorial-content">
+                        <div class="tutorial-duration">Duración: 18:20</div>
+                        <h3 class="tutorial-title">Contouring y Highlighting Avanzado</h3>
+                        <p class="tutorial-desc">Esculpe y resalta tus facciones como las celebridades.</p>
+                        <button class="btn-secondary">Ver Tutorial</button>
+                    </div>
+                </div>
+
+                <div class="tutorial-item">
+                    <div class="tutorial-thumb">
+                        <div class="img-placeholder">Miniatura del video<br>Recomendado: 1280x720px</div>
+                        <div class="play-overlay">
+                            <div class="play-btn">▶</div>
+                        </div>
+                    </div>
+                    <div class="tutorial-content">
+                        <div class="tutorial-duration">Duración: 8:15</div>
+                        <h3 class="tutorial-title">Labios Perfectos Todo el Día</h3>
+                        <p class="tutorial-desc">Secretos para labios que duran desde la mañana hasta la noche.</p>
+                        <button class="btn-secondary">Ver Tutorial</button>
+                    </div>
+                </div>
+
+                <div class="tutorial-item">
+                    <div class="tutorial-thumb">
+                        <div class="img-placeholder">Miniatura del video<br>Recomendado: 1280x720px</div>
+                        <div class="play-overlay">
+                            <div class="play-btn">▶</div>
+                        </div>
+                    </div>
+                    <div class="tutorial-content">
+                        <div class="tutorial-duration">Duración: 10:40</div>
+                        <h3 class="tutorial-title">Cejas Profesionales en Casa</h3>
+                        <p class="tutorial-desc">Técnicas para lograr cejas perfectamente definidas.</p>
+                        <button class="btn-secondary">Ver Tutorial</button>
+                    </div>
+                </div>
+
+                <div class="tutorial-item">
+                    <div class="tutorial-thumb">
+                        <div class="img-placeholder">Miniatura del video<br>Recomendado: 1280x720px</div>
+                        <div class="play-overlay">
+                            <div class="play-btn">▶</div>
+                        </div>
+                    </div>
+                    <div class="tutorial-content">
+                        <div class="tutorial-duration">Duración: 22:30</div>
+                        <h3 class="tutorial-title">Maquillaje de Novia Romántico</h3>
+                        <p class="tutorial-desc">Look completo para el día más importante de tu vida.</p>
+                        <button class="btn-secondary">Ver Tutorial</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- CONTACTO -->
+    <div id="contacto" class="page">
+        <section class="contact-section">
+            <div class="section-header">
+                <h2>CONTÁCTANOS</h2>
+                <p>Estamos aquí para ayudarte</p>
+            </div>
+
+            <div class="contact-info">
+                <div class="contact-card">
+                    <h3>EMAIL</h3>
+                    <p>info@nimbusbeauty.com</p>
+                    <p>ventas@nimbusbeauty.com</p>
+                </div>
+
+                <div class="contact-card">
+                    <h3>UBICACIÓN</h3>
+                    <p>Bogotá, Colombia</p>
+                    <p>Envíos a todo el país</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>NIMBUS BEAUTY</h3>
+                <p>Maquillaje de alta gama para la mujer moderna y sofisticada.</p>
+            </div>
+            <div class="footer-section">
+                <h3>CONTACTO</h3>
+                <p>Email: info@nimbusbeauty.com</p>
+                <p>Teléfono: +57 310 123 4567</p>
+                <p>Bogotá, Colombia</p>
+            </div>
+            <div class="footer-section">
+                <h3>SÍGUENOS</h3>
+                <p><a href="#">Instagram</a></p>
+                <p><a href="#">Facebook</a></p>
+                <p><a href="#">Pinterest</a></p>
+            </div>
+            <div class="footer-section">
+                <h3>INFORMACIÓN</h3>
+                <p><a href="#">Envíos y Devoluciones</a></p>
+                <p><a href="#">Política de Privacidad</a></p>
+                <p><a href="#">Términos y Condiciones</a></p>
+            </div>
+            <div class="footer-bottom">
+                  <h3>TELÉFONO</h3>
+                    <p>+57 310 123 4567</p>
+                    <p>Lun - Vie: 9am - 6pm</p>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 NIMBUS Beauty. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Función para cambiar entre páginas
+        function showPage(pageId) {
+            // Ocultar todas las páginas
+            const pages = document.querySelectorAll('.page');
+            pages.forEach(page => {
+                page.classList.remove('active');
+            });
+
+            // Mostrar la página seleccionada
+            const selectedPage = document.getElementById(pageId);
+            if (selectedPage) {
+                selectedPage.classList.add('active');
+            }
+
+            // Scroll al inicio
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // Event listeners para los botones
+        document.addEventListener('DOMContentLoaded', function() {
+            // Botones de agregar al carrito
+            const addToCartButtons = document.querySelectorAll('.btn-primary');
+            addToCartButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    alert('Producto agregado al carrito');
+                });
+            });
+
+            // Botones de ver tutorial
+            const watchButtons = document.querySelectorAll('.btn-secondary');
+            watchButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    alert('Abriendo tutorial...');
+                });
+            });
+        });
+    </script>
+</body>
+</html>
+                  
+
+                  
